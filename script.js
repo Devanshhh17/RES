@@ -1,5 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // Navigation elements
   const hamburgerBtn = document.getElementById('hamburger-btn');
   const mobileDrawer = document.getElementById('mobile-drawer');
   const drawerOverlay = document.getElementById('drawer-overlay');
@@ -8,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
   const sections = document.querySelectorAll('section');
 
-  // Toggle mobile drawer navigation
   function toggleDrawer(isOpen) {
     const shouldOpen = typeof isOpen === 'boolean' ? isOpen : !mobileDrawer.classList.contains('active');
     
@@ -25,7 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
       
       document.body.classList.add('drawer-open');
       
-      // Accessibility: focus on close button first after drawer slides open
       setTimeout(() => {
         drawerCloseBtn.focus();
       }, 50);
@@ -42,42 +39,35 @@ document.addEventListener('DOMContentLoaded', () => {
       
       document.body.classList.remove('drawer-open');
       
-      // Accessibility: return focus to trigger button
       hamburgerBtn.focus();
     }
   }
 
-  // Hamburger trigger click
   hamburgerBtn.addEventListener('click', (e) => {
     e.stopPropagation();
     toggleDrawer();
   });
 
-  // Drawer Close Button click
   drawerCloseBtn.addEventListener('click', () => {
     toggleDrawer(false);
   });
 
-  // Drawer Overlay backdrop click
   drawerOverlay.addEventListener('click', () => {
     toggleDrawer(false);
   });
 
-  // Close drawer when clicking mobile links
   mobileNavLinks.forEach(link => {
     link.addEventListener('click', () => {
       toggleDrawer(false);
     });
   });
 
-  // Escape key closes mobile drawer
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && mobileDrawer.classList.contains('active')) {
       toggleDrawer(false);
     }
   });
 
-  // Focus Trapping within Drawer
   mobileDrawer.addEventListener('keydown', (e) => {
     if (e.key !== 'Tab') return;
 
@@ -86,13 +76,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const lastEl = focusableEls[focusableEls.length - 1];
 
     if (e.shiftKey) {
-      // Shift + Tab: Wrap from first to last
       if (document.activeElement === firstEl) {
         lastEl.focus();
         e.preventDefault();
       }
     } else {
-      // Tab: Wrap from last to first
       if (document.activeElement === lastEl) {
         firstEl.focus();
         e.preventDefault();
@@ -100,10 +88,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Active navigation styling based on scroll position
   function highlightNavigation() {
     let activeSectionId = '';
-    const scrollPos = window.scrollY + 120; // offset header height
+    const scrollPos = window.scrollY + 120;
 
     sections.forEach(section => {
       const sectionTop = section.offsetTop;
@@ -113,12 +100,10 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    // Default to 'home' at the top of the page
     if (!activeSectionId && window.scrollY < 150) {
       activeSectionId = 'home';
     }
 
-    // Toggle active classes on desktop links
     navLinks.forEach(link => {
       link.classList.remove('active');
       if (link.getAttribute('href') === `#${activeSectionId}`) {
@@ -126,7 +111,6 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    // Toggle active classes on mobile links
     mobileNavLinks.forEach(link => {
       link.classList.remove('active');
       if (link.getAttribute('href') === `#${activeSectionId}`) {
@@ -135,7 +119,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Smooth scrolling adjustment for anchor link clicks
   const anchorLinks = document.querySelectorAll('a[href^="#"]');
   anchorLinks.forEach(anchor => {
     anchor.addEventListener('click', function(e) {
@@ -158,11 +141,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Scroll event listeners
   window.addEventListener('scroll', () => {
     highlightNavigation();
   });
 
-  // Set initial state
   highlightNavigation();
 });

@@ -6,33 +6,27 @@
   <title>Simplifying Compliance For Research Analysts | ResCompliance</title>
   <meta name="description" content="Secure, fast, and tailored compliance solutions for independent research analysts and firms. Streamline filings, regulatory clarity, and risk protection.">
   
-  <!-- Preconnect and Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
   
-  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ==========================================
-       SECTION 1: NAVBAR / HEADER
-       ========================================== -->
   <header class="header-nav" id="main-header">
     <div class="container navbar-container">
-      <!-- Logo -->
+  
       <a href="#" class="logo-link" id="logo">
         <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="40" height="40" rx="10" fill="#4A5BFF"/>
-          <!-- Shield Vector -->
           <path d="M20 9L11 13V20C11 25.5 14.8 30.7 20 32C25.2 30.7 29 25.5 29 20V13L20 9Z" fill="white" fill-opacity="0.2"/>
           <path d="M16 20L19 23L24 17" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <span class="logo-text">Res<span>Compliance</span></span>
       </a>
 
-      <!-- Desktop Navigation Menu -->
+     
       <nav aria-label="Main Navigation">
         <ul class="nav-menu">
           <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
@@ -44,7 +38,6 @@
         </ul>
       </nav>
 
-      <!-- Desktop Contact Us Button -->
       <div class="btn-contact-wrapper">
         <a href="#contact" class="btn btn-primary" style="border-radius: 8px; padding: 14px 24px;" id="btn-desktop-contact">Contact Us</a>
       </div>
@@ -58,11 +51,9 @@
     </div>
   </header>
 
-  <!-- Mobile Side Drawer & Overlay (Tablet & Mobile) -->
   <div class="mobile-drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
   <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation Drawer" aria-hidden="true">
     <div class="drawer-header">
-      <!-- Logo inside drawer -->
       <a href="#" class="logo-link">
         <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="40" height="40" rx="10" fill="#4A5BFF"/>
@@ -71,7 +62,6 @@
         </svg>
         <span class="logo-text">Res<span>Compliance</span></span>
       </a>
-      <!-- Close button inside drawer -->
       <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Close Mobile Menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <line x1="18" y1="6" x2="6" y2="18"/>
@@ -94,9 +84,6 @@
     </div>
   </aside>
 
-  <!-- ==========================================
-       SECTION 2: HERO
-       ========================================== -->
   <main>
     <section class="hero-section" id="home">
       <div class="container hero-container">
@@ -105,7 +92,6 @@
           <h1 class="hero-heading">
             Simplifying <br>
             <span class="highlight">Compliance
-              <!-- Underline SVG exactly under word Compliance -->
               <svg class="underline-svg" viewBox="0 0 200 12" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
                 <path d="M4 8C50 2 150 2 196 8" stroke="#4A5BFF" stroke-width="4" stroke-linecap="round"/>
               </svg>
@@ -117,7 +103,6 @@
             Stay Focused On Your Insights—We'll Handle The Compliance. Our Expert Solutions Ensure Your Research Practices Meet Every Regulatory Requirement With Confidence And Ease.
           </p>
 
-          <!-- Feature List -->
           <ul class="hero-feature-list">
             <li class="hero-feature-item">
               <span class="icon-checkmark">
@@ -139,29 +124,22 @@
             </li>
           </ul>
 
-          <!-- CTAs -->
           <div class="hero-ctas">
             <a href="#services" class="btn btn-primary" id="btn-get-started">Get Started</a>
             <a href="#contact" class="btn btn-secondary" id="btn-book-consultation">Book A Consultation</a>
           </div>
         </div>
 
-        <!-- Right Graphics -->
         <div class="hero-graphic">
-          <!-- Decorative arrows above illustration -->
           <svg class="hero-deco-arrow" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M10 10C26.5 10 32.5 26.5 27 37.5C24.25 43 16 48.5 27 45.75" stroke="#4A5BFF" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3"/>
             <path d="M23 42L28.5 45.75L26 50.5" stroke="#4A5BFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
 
           <div class="hero-image-wrapper">
-            <!-- Background Shape -->
             <div class="hero-bg-shape"></div>
             
-            <!-- Main Illustration -->
             <img src="assets/images/hero_illustration.png" alt="Compliance dashboard graphic" class="hero-main-image" width="480" height="384">
-            
-            <!-- Floating Card 1: Trusted By -->
             <div class="floating-card-trusted" id="card-trusted-by">
               <div class="trusted-avatar-stack">
                 <span class="trusted-avatar">AN</span>
@@ -173,8 +151,6 @@
                 <span class="trusted-val">250+ Professionals</span>
               </div>
             </div>
-
-            <!-- Floating Card 2: Clients Rating -->
             <div class="floating-card-rating" id="card-rating">
               <div class="rating-header">
                 <span class="rating-value">4.8</span>
@@ -198,14 +174,12 @@
          ========================================== -->
     <section class="compliance-section" id="services">
       <div class="container compliance-container">
-        <!-- Left Illustration -->
         <div class="compliance-graphic">
           <div class="compliance-image-wrapper">
             <img src="assets/images/compliance_illustration.png" alt="Analytics and compliance dashboard visual graphic representation" class="compliance-main-image" width="460" height="368">
           </div>
         </div>
 
-        <!-- Right Content Details -->
         <div class="compliance-content">
           <div class="compliance-header">
             <h2 class="compliance-heading">Why <span class="highlight">Compliance</span> Matters<br>For Research Analysts</h2>
@@ -214,12 +188,12 @@
             </p>
           </div>
 
-          <!-- Feature Cards -->
+          
           <div class="compliance-cards-stack">
-            <!-- Card 1 -->
+          
             <article class="compliance-card" id="card-regulatory-clarity">
               <div class="card-icon-box">
-                <!-- Magnifying glass icon -->
+               
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="11" cy="11" r="8"/>
                   <line x1="21" y1="21" x2="16.65" y2="16.65"/>
@@ -232,10 +206,10 @@
               </div>
             </article>
 
-            <!-- Card 2 -->
+            
             <article class="compliance-card" id="card-filings-clarity">
               <div class="card-icon-box">
-                <!-- Document icon -->
+               
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
                   <polyline points="14 2 14 8 20 8"/>
@@ -250,10 +224,10 @@
               </div>
             </article>
 
-            <!-- Card 3 -->
+         
             <article class="compliance-card" id="card-risk-protection">
               <div class="card-icon-box">
-                <!-- Shield icon -->
+              
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                   <path d="M12 8v8"/>
@@ -271,9 +245,7 @@
     </section>
   </main>
 
-  <!-- ==========================================
-       FOOTER
-       ========================================== -->
+
   <footer class="footer-section" id="contact">
     <div class="container">
       <div class="footer-top">
@@ -302,7 +274,7 @@
     </div>
   </footer>
 
-  <!-- Main JS file -->
+ 
   <script src="script.js"></script>
 </body>
 </html>

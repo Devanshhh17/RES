@@ -1,10 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
 
-/* ==========================================
-   CSS VARIABLES & DESIGN SYSTEM
-   ========================================== */
+
 :root {
-  /* Primary Colors */
+  
   --primary-blue: #4A5BFF;
   --primary-blue-hover: #3142E6;
   --primary-blue-light: rgba(74, 91, 255, 0.08);
@@ -14,22 +12,20 @@
   --border-color: #E8EAF7;
   --white: #FFFFFF;
   
-  /* Additional Accents */
+  
   --gold-star: #FFB800;
   
-  /* Shadows */
+  
   --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
   --shadow-hover: 0 12px 30px rgba(74, 91, 255, 0.12);
   --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.05);
   --shadow-card-hover: 0 15px 35px rgba(74, 91, 255, 0.1);
 
-  /* Transitions */
+  
   --transition-normal: 0.3s ease;
 }
 
-/* ==========================================
-   BASE STYLES & TYPOGRAPHY
-   ========================================== */
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -85,7 +81,7 @@ img {
   display: block;
 }
 
-/* Base Button Styles */
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -103,7 +99,7 @@ img {
   background-color: var(--primary-blue);
   color: var(--white);
   border: 2px solid var(--primary-blue);
-  padding: 12px 22px; /* Total matches 14px 24px padding border-box layout */
+  padding: 12px 22px; 
 }
 
 .btn-primary:hover {
@@ -126,7 +122,7 @@ img {
   transform: scale(1.05);
 }
 
-/* Focus States for Accessibility */
+
 a:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--primary-blue);
@@ -139,7 +135,7 @@ button:focus-visible {
   outline-offset: 4px;
 }
 
-/* Container */
+
 .container {
   width: 100%;
   max-width: 1280px;
@@ -147,9 +143,7 @@ button:focus-visible {
   padding: 0 40px;
 }
 
-/* ==========================================
-   1. NAVBAR SECTION
-   ========================================== */
+
 .header-nav {
   position: fixed;
   top: 0;
@@ -170,7 +164,7 @@ button:focus-visible {
   width: 100%;
 }
 
-/* Logo */
+
 .logo-link {
   display: flex;
   align-items: center;
@@ -192,7 +186,7 @@ button:focus-visible {
   color: var(--primary-blue);
 }
 
-/* Navigation Links (Desktop) */
+
 .nav-menu {
   display: flex;
   align-items: center;
@@ -237,7 +231,7 @@ button:focus-visible {
   transform: scaleX(1);
 }
 
-/* Hamburger Trigger */
+
 .hamburger-toggle {
   display: none;
   flex-direction: column;
@@ -271,7 +265,7 @@ button:focus-visible {
   transform: translateY(-8px) rotate(-45deg);
 }
 
-/* Mobile Drawer Overlay Backdrop */
+
 .mobile-drawer-overlay {
   position: fixed;
   top: 0;
@@ -291,7 +285,7 @@ button:focus-visible {
   pointer-events: auto;
 }
 
-/* Slide-from-Right Mobile Drawer */
+
 .mobile-drawer {
   position: fixed;
   top: 0;
@@ -314,7 +308,7 @@ button:focus-visible {
   transform: translateX(0);
 }
 
-/* Scroll Lock on Body */
+
 body.drawer-open {
   overflow: hidden;
 }
@@ -387,9 +381,7 @@ body.drawer-open {
   font-weight: 500;
 }
 
-/* ==========================================
-   2. HERO SECTION
-   ========================================== */
+
 .hero-section {
   padding-top: 160px;
   padding-bottom: 100px;
@@ -405,7 +397,7 @@ body.drawer-open {
   align-items: center;
 }
 
-/* Left Content */
+
 .hero-content {
   display: flex;
   flex-direction: column;
@@ -422,7 +414,7 @@ body.drawer-open {
   display: inline-block;
 }
 
-/* Underline SVG decoration exactly under Compliance */
+
 .hero-heading span.highlight .underline-svg {
   position: absolute;
   left: 0;
@@ -437,7 +429,7 @@ body.drawer-open {
   max-width: 580px;
 }
 
-/* Feature Checklist */
+
 .hero-feature-list {
   display: flex;
   flex-direction: column;
@@ -478,13 +470,13 @@ body.drawer-open {
   color: var(--dark-heading);
 }
 
-/* Buttons */
+
 .hero-ctas {
   display: flex;
   gap: 20px;
 }
 
-/* Right Illustration & Cards */
+
 .hero-graphic {
   position: relative;
   display: flex;
@@ -498,7 +490,7 @@ body.drawer-open {
   position: relative;
 }
 
-/* Abstract back shape */
+
 .hero-bg-shape {
   position: absolute;
   top: 50%;
@@ -520,7 +512,7 @@ body.drawer-open {
   z-index: 1;
 }
 
-/* Floating Card 1 */
+
 .floating-card-trusted {
   position: absolute;
   top: 15%;
@@ -578,7 +570,7 @@ body.drawer-open {
   color: var(--dark-heading);
 }
 
-/* Floating Card 2 */
+
 .floating-card-rating {
   position: absolute;
   bottom: 15%;
@@ -624,7 +616,7 @@ body.drawer-open {
   font-weight: 500;
 }
 
-/* Decorative Arrow Shape */
+
 .hero-deco-arrow {
   position: absolute;
   top: -40px;
@@ -636,7 +628,7 @@ body.drawer-open {
   z-index: 2;
 }
 
-/* Keyframes */
+
 @keyframes float-y {
   0% { transform: translateY(0); }
   100% { transform: translateY(-12px); }
@@ -652,9 +644,7 @@ body.drawer-open {
   50% { transform: translateY(-8px) rotate(5deg); }
 }
 
-/* ==========================================
-   3. WHY COMPLIANCE MATTERS SECTION
-   ========================================== */
+
 .compliance-section {
   padding: 100px 0;
   background-color: var(--light-bg);
@@ -669,7 +659,7 @@ body.drawer-open {
   align-items: center;
 }
 
-/* Left Illustration Block */
+
 .compliance-graphic {
   position: relative;
   display: flex;
@@ -689,7 +679,7 @@ body.drawer-open {
   filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.03));
 }
 
-/* Right Content Details */
+
 .compliance-content {
   display: flex;
   flex-direction: column;
@@ -712,14 +702,14 @@ body.drawer-open {
   line-height: 1.8;
 }
 
-/* Feature Cards Stack */
+
 .compliance-cards-stack {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-/* Feature Card */
+
 .compliance-card {
   background-color: var(--white);
   border: 1px solid var(--border-color);
@@ -784,9 +774,7 @@ body.drawer-open {
   color: var(--body-text);
 }
 
-/* ==========================================
-   FOOTER SECTION
-   ========================================== */
+
 .footer-section {
   background-color: var(--white);
   padding: 60px 0 30px;
@@ -826,11 +814,9 @@ body.drawer-open {
   color: #777777;
 }
 
-/* ==========================================
-   4. RESPONSIVE STYLES
-   ========================================== */
 
-/* Breakpoint 1024px */
+
+
 @media (max-width: 1024px) {
   .hero-container {
     gap: 40px;
@@ -841,7 +827,7 @@ body.drawer-open {
   }
 }
 
-/* Breakpoint 768px (Tablet) */
+
 @media (max-width: 768px) {
   h1 {
     font-size: 54px;
@@ -851,7 +837,7 @@ body.drawer-open {
     font-size: 46px;
   }
   
-  /* Navbar changes to Hamburger */
+  
   .nav-menu,
   .btn-contact-wrapper {
     display: none;
@@ -861,7 +847,7 @@ body.drawer-open {
     display: flex;
   }
   
-  /* Hero stacks vertically */
+  
   .hero-section {
     padding-top: 120px;
     padding-bottom: 80px;
@@ -896,14 +882,14 @@ body.drawer-open {
     right: -20px;
   }
   
-  /* Compliance Section Stacks vertically */
+  
   .compliance-container {
     grid-template-columns: 1fr;
     gap: 60px;
   }
   
   .compliance-graphic {
-    order: 2; /* illustration moves below */
+    order: 2; 
   }
   
   .compliance-content {
@@ -922,7 +908,7 @@ body.drawer-open {
     text-align: left;
   }
   
-  /* Footer */
+  
   .footer-top {
     flex-direction: column;
     gap: 24px;
@@ -936,7 +922,7 @@ body.drawer-open {
   }
 }
 
-/* Breakpoint 480px (Mobile) */
+
 @media (max-width: 480px) {
   h1 {
     font-size: 38px;
@@ -950,13 +936,13 @@ body.drawer-open {
     padding: 0 20px;
   }
   
-  /* Mobile drawer adjustments */
+  
   .mobile-drawer {
     width: 80%;
     padding: 20px 24px;
   }
   
-  /* Hero buttons stack */
+  
   .hero-ctas {
     flex-direction: column;
     width: 100%;
@@ -976,7 +962,7 @@ body.drawer-open {
     text-align: left;
   }
   
-  /* Floating cards stack or position adjustments */
+  
   .floating-card-trusted {
     position: relative;
     top: 0;
@@ -1002,7 +988,7 @@ body.drawer-open {
     display: none;
   }
   
-  /* Compliance card mobile padding */
+  
   .compliance-card {
     flex-direction: column;
     align-items: flex-start;
@@ -1010,3 +996,4 @@ body.drawer-open {
     padding: 20px;
   }
 }
+
